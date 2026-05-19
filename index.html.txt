@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一个网站</title>
+</head>
+<body>
+    <h1>嘿嘿，我也有个人网站啦！</h1>
+    <p>这是我通过 AI 教程，从零开始部署的第一个网页～</p>
+</body>
+</html>
